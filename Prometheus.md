@@ -1,4 +1,4 @@
-### Arquivo de Configuração do Prometheus
+# Arquivo de Configuração do Prometheus
 
 Este arquivo de configuração YAML é usado para definir as configurações de métricas no Prometheus, um sistema de monitoramento e alerta. O arquivo está estruturado da seguinte forma:
 
