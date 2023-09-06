@@ -1,4 +1,4 @@
-# Camada Controller
+# Classe Controller
 ```java
 @RestController
 @RequestMapping("/contas")
