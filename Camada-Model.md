@@ -52,3 +52,39 @@ public Conta(@NotBlank @Size(min = 2) String titular, @Min(10000000000L) @Max(99
 - `@Min(10000000)` e `@Max(99999999)`: Validam os limites mínimo e máximo para o campo `numeroConta`.
 
 - `@Min(0)`: Valida que o saldo não pode ser negativo.
+
+
+# Classe ContaDTO
+
+A classe `ContaDTO` representa um objeto de Transferência de Dados (DTO) para informações de conta bancária. Ela é usada para encapsular dados relacionados a uma conta bancária, como ID, titular, CPF e número da conta.
+
+## Campos
+
+- `id` (Long): O ID único da conta bancária.
+- `titular` (String): O nome do titular da conta bancária.
+- `cpf` (long): O número do CPF do titular da conta bancária.
+- `numeroConta` (int): O número da conta bancária.
+
+## Métodos
+
+Esta classe geralmente incluirá métodos getters e setters para acessar e modificar os campos privados (id, titular, cpf e numeroConta) de acordo com as necessidades do seu projeto. Além disso, você pode adicionar construtores, métodos auxiliares e validações de dados conforme necessário.
+
+Exemplo de um método getter para o campo `id`:
+
+```java
+public Long getId() {
+    return id;
+}
+```
+
+## Exemplo de Uso
+
+Aqui está um exemplo de como você pode criar e usar um objeto `ContaDTO`:
+
+```java
+ContaDTO conta = new ContaDTO();
+conta.setId(1L);
+conta.setTitular("João da Silva");
+conta.setCpf(12345678901L);
+conta.setNumeroConta(1001);
+```
