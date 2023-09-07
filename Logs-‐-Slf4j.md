@@ -1,13 +1,9 @@
-# Documentação SLF4J - Exemplo de Uso
-
-## Resumo
+# SLF4J 
 
 SLF4J (Simple Logging Facade for Java) é um framework de registro (logging) que fornece uma API simples e flexível para lidar com mensagens de log em aplicações.
 Neste exemplo, mostraremos como usar o SLF4J em um serviço de contas bancárias (`ContaService`) para registrar informações relevantes ao realizar operações bancárias, como saques, depósitos e consultas de saldo.
 
-## Uso do SLF4J em Java
-
-Para usar o SLF4J em um projeto Java, siga estas etapas:
+## Como usar
 
 1. Adicione as dependências necessárias ao seu arquivo de construção (por exemplo, Maven ou Gradle). Certifique-se de incluir a API do SLF4J e uma implementação de logging, como o Logback, junto com seu binding SLF4J correspondente.
 
