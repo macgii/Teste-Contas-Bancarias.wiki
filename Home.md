@@ -1,25 +1,16 @@
-Bem vindo ao wiki de Contas Bancárias
+<a href="https://github.com/macgii/Teste-Contas-Bancarias/wiki/Documenta%C3%A7%C3%A3o-API" target="_blank">Documentação API</a>
 
-## Links Úteis para Acessar
-### Explore a API!
-Aqui, você encontrará uma lista de links úteis que oferecem documentação e ferramentas para interação com os recursos e funcionalidades, proporcionando uma experiência completa de desenvolvimento, monitoramento e análise de código. Vamos dar uma olhada:
+<a href="https://github.com/macgii/Teste-Contas-Bancarias/wiki/Desenvolvimento-de-c%C3%B3digo" target="_blank">Desenvolvimento de Código</a>
 
-[Documentação API](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Documenta%C3%A7%C3%A3o-API)
+<a href="https://github.com/macgii/Teste-Contas-Bancarias/wiki/Logging" target="_blank">Logging</a>
 
-[Desenvolvimento de Código](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Desenvolvimento-de-c%C3%B3digo)
+<a href="https://github.com/macgii/Teste-Contas-Bancarias/wiki/Teste" target="_blank">Teste</a>
 
-[Logging](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Logging)
+<a href="https://github.com/macgii/Teste-Contas-Bancarias/wiki/Integra%C3%A7%C3%A3o-Cont%C3%ADnua-(CI-CD)" target="_blank">Integração Contínua (CI/CD)</a>
 
-[Teste](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Teste)
+<a href="https://github.com/macgii/Teste-Contas-Bancarias/wiki/Monitoramento-e-M%C3%A9tricas" target="_blank">Monitoramento e Métricas</a>
 
-[Integração Contínua (CI/CD)](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Integra%C3%A7%C3%A3o-Cont%C3%ADnua-(CI-CD))
+<a href="https://github.com/macgii/Teste-Contas-Bancarias/wiki/Qualidade-de-C%C3%B3digo" target="_blank">Qualidade de Código</a>
 
-[Monitoramento e Méticas](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Monitoramento-e-M%C3%A9tricas)
-
-[Qualidade de Código](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Qualidade-de-C%C3%B3digo)
-
-[Docker](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Docker)
-
-
-
+<a href="https://github.com/macgii/Teste-Contas-Bancarias/wiki/Docker" target="_blank">Docker</a>
 
