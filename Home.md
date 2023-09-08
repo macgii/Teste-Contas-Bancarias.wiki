@@ -14,6 +14,6 @@ Prometheus é um sistema de monitoramento de código aberto que coleta métricas
 ### **Grafana** - [http://localhost:3000/login](http://localhost:3000/login)
 Grafana é uma plataforma de análise e visualização de código aberto que permite criar painéis e gráficos personalizados para seus dados.
 
-### **Swagger** - [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
+
 Swagger é uma ferramenta que permite criar, documentar e testar APIs REST de forma interativa.
 
