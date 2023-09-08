@@ -14,6 +14,12 @@ Aqui, você encontrará uma lista de links úteis que oferecem documentação e 
 
 [CI/CD](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Integra%C3%A7%C3%A3o-Cont%C3%ADnua-(CI-CD))
 
+[Monitoramento](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Monitoramento-e-M%C3%A9tricas)
+
+[Qualidade](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Qualidade-de-C%C3%B3digo)
+
+[Docker](https://github.com/macgii/Teste-Contas-Bancarias/wiki/Docker)
+
 
 
 
