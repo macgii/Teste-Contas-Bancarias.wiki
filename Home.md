@@ -19,6 +19,3 @@ Swagger é uma ferramenta que permite criar, documentar e testar APIs REST de fo
 
 ### **SonarCloud** - [https://sonarcloud.io/summary/new_code?id=macgii_Teste-Contas-Bancarias&branch=main](https://sonarcloud.io/summary/new_code?id=macgii_Teste-Contas-Bancarias&branch=main)
 SonarCloud é uma plataforma de análise de código que fornece insights sobre a qualidade do código, identifica problemas e ajuda a melhorar a manutenção do software.
-
-### **Dockerhub** - [https://hub.docker.com/u/macgii](https://hub.docker.com/u/macgii)
-Dockerhub é um registro de contêineres que permite armazenar, compartilhar e gerenciar imagens de contêineres Docker.
