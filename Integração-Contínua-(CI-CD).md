@@ -1,5 +1,6 @@
-
 ## Configuração do Pipeline de Integração Contínua (CI/CD)
+
+![CI](https://github.com/macgii/assets/blob/main/ci.png)
 
 Este código YAML define um pipeline de CI/CD com várias etapas para automação de compilação, testes, análise de código e implantação. Cada etapa do pipeline é definida como um "job" e é executada em um ambiente Ubuntu.
 
