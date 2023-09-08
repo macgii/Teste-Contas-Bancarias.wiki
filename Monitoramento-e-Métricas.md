@@ -8,11 +8,19 @@
    - *Benefícios*: O Micrometer fornece uma API consistente para a instrumentação de código, facilitando a transição entre diferentes sistemas de monitorização sem a necessidade de reescrever o código de instrumentação.
 
 2. **Prometheus**:
+
+### **Prometheus** - [http://localhost:9090/](http://localhost:9090/)
+Prometheus é um sistema de monitoramento de código aberto que coleta métricas e estatísticas sobre sistemas em execução.
+
    - *Papel*: O Prometheus é uma ferramenta de monitorização e alerta de código aberto projetada para fiabilidade e escalabilidade. É um banco de dados de séries temporais e um sistema de monitorização de busca ativa.
    - *Utilização*: O Prometheus recolhe dados métricos de aplicações instrumentadas e armazena-os na sua base de dados de séries temporais. Também suporta consultas e alertas baseados nestas métricas.
    - *Benefícios*: O Prometheus é adequado para ambientes dinâmicos e pode escalar para lidar com um grande número de métricas. Possui uma linguagem de consulta poderosa (PromQL) para análise e visualização de métricas.
 
 3. **Grafana**:
+
+### **Grafana** - [http://localhost:3000/login](http://localhost:3000/login)
+Grafana é uma plataforma de análise e visualização de código aberto que permite criar painéis e gráficos personalizados para seus dados.
+
    - *Papel*: O Grafana é uma plataforma de código aberto para monitorização e observabilidade. Ele fornece uma interface gráfica para criar painéis, consultar fontes de dados (incluindo o Prometheus) e visualizar métricas.
    - *Utilização*: O Grafana conecta-se a fontes de dados como o Prometheus, permitindo aos utilizadores criar painéis personalizáveis com visualizações como gráficos, tabelas e gráficos. É uma escolha popular para criar painéis de monitorização interativos e amigáveis para o utilizador.
    - *Benefícios*: A flexibilidade do Grafana e a ampla gama de plugins tornam-no uma ferramenta valiosa para criar painéis de monitorização em tempo real e alertas. Permite aos utilizadores criar alertas personalizados e configurar notificações com base em limiares métricos.
@@ -66,6 +74,10 @@ scrape_configs:
 Este arquivo de configuração permite ao Prometheus coletar métricas da aplicação "contas" hospedada em "host.docker.internal" na porta 8080 e aplicar rótulos para identificação e organização das métricas.
 
 # Spring Boot Actuator 
+
+ ### **Actuator** - [http://localhost:8080/actuator](http://localhost:8080/actuator)
+  
+O Spring Boot Actuator oferece informações sobre o aplicativo em execução, métricas, status de saúde e muito mais.
 
 É um conjunto de recursos e ferramentas prontos para uso em produção que vêm integrados ao framework Spring Boot. Esses recursos ajudam a monitorar e gerenciar suas aplicações Spring Boot em um ambiente de produção. O Spring Boot Actuator fornece uma ampla gama de funcionalidades, incluindo:
 
