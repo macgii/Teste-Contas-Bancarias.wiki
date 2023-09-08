@@ -1,6 +1,4 @@
-Bem vindo ao wiki de Contas Bancárias
-
-# Explore a API!
+#Bem vindo ao wiki de Contas Bancárias
 
 ## Prefácio: 
 
