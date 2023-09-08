@@ -1,5 +1,6 @@
 # SwaggerConfig
 ### **Swagger** - [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
+Swagger é uma ferramenta que permite criar, documentar e testar APIs REST de forma interativa.
 
 Esta configuração foi usada para gerar a documentação do Swagger para a API de Contas Bancárias.
 
