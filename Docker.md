@@ -225,3 +225,8 @@ app:
 - Define a variável de ambiente `SPRING_PROFILES_ACTIVE` com o valor "prod".
 
 Este arquivo Docker Compose permite criar um ambiente de desenvolvimento ou produção com vários serviços integrados. Certifique-se de ter as imagens Docker apropriadas disponíveis para executar esses serviços e de que os volumes definidos existem no sistema de arquivos do host.
+
+### **Dockerhub** - [https://hub.docker.com/u/macgii](https://hub.docker.com/u/macgii)
+Dockerhub é um registro de contêineres que permite armazenar, compartilhar e gerenciar imagens de contêineres Docker.
+
+![Dockerhub](https://github.com/macgii/assets/blob/main/dockerhub.png)
