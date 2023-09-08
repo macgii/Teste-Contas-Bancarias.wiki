@@ -4,7 +4,7 @@
     <a href="https://github.com/macgii">
     <img style="border-radius: 50%;" src="https://avatars2.githubusercontent.com/u/123906486?v=4" width="200px;" alt=""/>
     <br>
-    <sub><b>Giovana Oliveira</b></sub></a>
+    <sub><b>Giovana Maiara Oliveira</b></sub></a>
     <br>
     <br>
 
