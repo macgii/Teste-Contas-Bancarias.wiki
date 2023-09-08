@@ -17,5 +17,3 @@ Grafana é uma plataforma de análise e visualização de código aberto que per
 ### **Swagger** - [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
 Swagger é uma ferramenta que permite criar, documentar e testar APIs REST de forma interativa.
 
-### **SonarCloud** - [https://sonarcloud.io/summary/new_code?id=macgii_Teste-Contas-Bancarias&branch=main](https://sonarcloud.io/summary/new_code?id=macgii_Teste-Contas-Bancarias&branch=main)
-SonarCloud é uma plataforma de análise de código que fornece insights sobre a qualidade do código, identifica problemas e ajuda a melhorar a manutenção do software.
