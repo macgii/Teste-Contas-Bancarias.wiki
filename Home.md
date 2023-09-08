@@ -4,15 +4,7 @@ Bem vindo ao wiki de Contas Bancárias
 ### Explore a API!
 Aqui, você encontrará uma lista de links úteis que oferecem documentação e ferramentas para interação com os recursos e funcionalidades, proporcionando uma experiência completa de desenvolvimento, monitoramento e análise de código. Vamos dar uma olhada:
 
- ### **Actuator** - [http://localhost:8080/actuator](http://localhost:8080/actuator)
-  
-O Spring Boot Actuator oferece informações sobre o aplicativo em execução, métricas, status de saúde e muito mais.
 
-### **Prometheus** - [http://localhost:9090/](http://localhost:9090/)
-Prometheus é um sistema de monitoramento de código aberto que coleta métricas e estatísticas sobre sistemas em execução.
-
-### **Grafana** - [http://localhost:3000/login](http://localhost:3000/login)
-Grafana é uma plataforma de análise e visualização de código aberto que permite criar painéis e gráficos personalizados para seus dados.
 
 
 
